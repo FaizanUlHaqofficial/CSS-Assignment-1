@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+body{
+
+    background-color: #000;
+    color: white;
+
+}
+
+
+nav {
+    background-color: #1a1a1a;
+    color: #fff;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* ===== BUTTON KO LINK JESA BANAYE ===== */
+.button {
+    background-color: #e1f5f7;
+    color: #000;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;      /* Underline hatane ke liye */
+    display: inline-block;      /* Proper sizing ke liye */
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #ffffff;
+}
+
+.timetable-container {
+    padding: 50px;
+    font-family: Arial, sans-serif;
+    color: black;
+
+}
+
+.title {
+    text-align: center;
+    color: #ffffff;
+}
+
+.timetable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.timetable th,
+.timetable td {
+    border: 1px solid #444;
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.timetable th {
+    background-color: #2d2d2d;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.timetable tr:nth-child(even) {
+    background-color: #252525;
+}
+
+.timetable tr:nth-child(odd) {
+    background-color: #1a1a1a;
+}
+
+.timetable td {
+    color: #e0e0e0;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: #aaaaaa;
+    text-align: center;
+    padding: 10px 0;
+    bottom: 0;
+    width: 100%;
+}
